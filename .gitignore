@@ -1,4 +1,4 @@
 node_modules
-.env
 .locals
 .vercel
+config.bat
